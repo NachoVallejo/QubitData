@@ -1,0 +1,11 @@
+customer_id,name,email,phone,city
+1,Ana Perez,ana@email.com,3001234567,Bogota
+2,Carlos Ruiz,carlos@email.com,,Medellin
+3,Laura Gomez,laura@email.com,3019876543,Cali
+4,Juan Torres,juan@email.com,3024567890,Bogota
+5,Maria Lopez,,3031112233,Bogota
+6,Ana Perez,ana@email.com,3001234567,Bogota
+7,Luis Diaz,luis@email.com,,Barranquilla
+8,Paula Rios,paula@email.com,3049998888,Cartagena
+9,Pedro Mora,pedro@email.com,3057776666,Bucaramanga
+10,Maria Lopez,,3031112233,Bogota

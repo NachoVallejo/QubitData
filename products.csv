@@ -1,0 +1,11 @@
+product_id,product_name,price,category
+P001,Product A,10.5,Cat_01
+P002,Product B,12.0,Cat_02
+P003,Product C,11.5,Cat_03
+P004,Product D,,Cat_04
+P005,Product E,not_available,Cat_05
+P006,Product F,13.0,Cat_06
+P007,Product G,14.5,Cat_07
+P008,Product H,15.0,Cat_08
+P009,Product I,16.5,Cat_09
+P010,Product J,17.0,Cat_10

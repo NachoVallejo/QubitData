@@ -1,0 +1,36 @@
+{
+  "overall_score": 87,
+  "total_rows": 8,
+  "total_columns": 5,
+  "nulls_by_column": {
+    "order_id": 0,
+    "customer_id": 0,
+    "order_date": 0,
+    "revenue": 0,
+    "category": 0
+  },
+  "duplicates": {
+    "count": 0,
+    "percentage": 0.0
+  },
+  "type_issues": [
+    {
+      "column": "revenue",
+      "expected_type": "numeric",
+      "invalid_values": 2,
+      "numeric_ratio": 0.75
+    }
+  ],
+  "cardinality_issues": [
+    {
+      "column": "order_id",
+      "issue": "high_cardinality",
+      "unique_values": 8,
+      "unique_ratio": 1.0
+    }
+  ],
+  "top_issues": [
+    "revenue has 2 non numeric values",
+    "order_id has high cardinality (8 unique values)"
+  ]
+}
